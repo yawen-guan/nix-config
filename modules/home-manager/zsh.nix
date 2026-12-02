@@ -21,7 +21,7 @@
           local bg=""
 
           case "$1" in
-            vm-mine) bg="#252035" ;;
+            vm-mine) bg="#360f5a" ;;
             vm-work) bg="#06402B" ;;
           esac
 
