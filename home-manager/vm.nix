@@ -42,8 +42,8 @@
   };
 
   home = {
-    username = "vmiya";
-    homeDirectory = "/home/vmiya";
+    username = lib.mkDefault "vmiya";
+    homeDirectory = lib.mkDefault "/home/${config.home.username}";
     stateVersion = "23.05";
   };
 
