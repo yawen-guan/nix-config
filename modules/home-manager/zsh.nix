@@ -22,7 +22,7 @@
 
           case "$1" in
             vm-mine) bg="#252035" ;;
-            vm-work) bg="#235221" ;;
+            vm-work) bg="#06402B" ;;
           esac
 
           if [[ -z "$bg" || ! -t 1 ]]; then
