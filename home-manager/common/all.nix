@@ -200,8 +200,4 @@
       };
     };
   };
-  xdg.configFile."kitty/ssh.conf".text = ''
-    hostname vm
-      color_scheme Duskfox
-  '';
 }

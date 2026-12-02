@@ -14,6 +14,38 @@
 
     # Extra commands for .zshrc file.
     initContent = ''
+      # Kitty SSH with host-specific background colors
+      # read: https://wiki.archlinux.org/title/Kitty#Terminal_issues_with_SSH
+      if [[ "$TERM" == "xterm-kitty" ]]; then
+        ssh() {
+          local bg=""
+
+          case "$1" in
+            vm-mine) bg="#252035" ;;
+            vm-work) bg="#235221" ;;
+          esac
+
+          if [[ -z "$bg" || ! -t 1 ]]; then
+            /usr/bin/ssh "$@"
+            return $?
+          fi
+
+          # Change only the background color
+          printf '\e]11;%s\e\\' "$bg"
+
+          local ret=0
+          {
+            kitty +kitten ssh "$@"
+            ret=$?
+          } always {
+            # Restore the original background
+            printf '\e]111\e\\'
+          }
+
+          return $ret
+        }
+      fi
+
       # default editor
       export EDITOR=vim
       # doom emacs
@@ -24,9 +56,6 @@
       LC_ALL=en_US.UTF-8
       # zsh auto-suggestion text color
       ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=247'
-      # kitty ssh
-      # read: https://wiki.archlinux.org/title/Kitty#Terminal_issues_with_SSH
-      [ "$TERM" = "xterm-kitty" ] && alias ssh="kitty +kitten ssh"
       # pyenv
       export PYENV_ROOT="$HOME/.pyenv"
       [[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"
