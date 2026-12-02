@@ -132,7 +132,7 @@
           };
           modules = [ ./home-manager/homepc.nix ];
         };
-        "vmiya@vubuntu" = home-manager.lib.homeManagerConfiguration {
+        "vmiya@vm-mine" = home-manager.lib.homeManagerConfiguration {
           pkgs = nixpkgs.legacyPackages.x86_64-linux;
           extraSpecialArgs = {
             inherit inputs outputs;
