@@ -20,6 +20,7 @@
       overlays.additions
       overlays.modifications
       overlays.unstable-packages
+      overlays.old-packages
 
       # You can also add overlays exported from other flakes:
       # neovim-nightly-overlay.overlays.default
@@ -87,7 +88,8 @@
     graphviz
     imagemagick
     # === PDF ===
-    zotero # extensions: zotero-better-bibtex, zotero-style
+    # TODO: use `zotero` instead of `old.zotero` when it builds
+    old.zotero # extensions: zotero-better-bibtex, zotero-style
     pdftk
     diff-pdf
 

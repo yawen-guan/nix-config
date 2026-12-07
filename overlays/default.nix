@@ -22,4 +22,12 @@
       config.allowUnfree = true;
     };
   };
+
+  # Accessible through 'pkgs.old'
+  old-packages = final: _prev: {
+    old = import inputs.nixpkgs-old {
+      system = final.stdenv.hostPlatform.system;
+      config.allowUnfree = true;
+    };
+  };
 }
