@@ -67,8 +67,10 @@
     unstable.scala-cli
     # === Rust ===
     # rustup
-    # === Tex ===
+    # === Typesetting ===
     texlive.combined.scheme-full
+    typst
+    tinymist # LSP for Typst
   ];
 
   programs = {
