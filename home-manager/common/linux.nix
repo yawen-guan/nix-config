@@ -13,6 +13,7 @@
     diffpdf
     resources
     libreoffice
+    pdfpc # for presentation
 
     # ===== Fonts =====
     iosevka
