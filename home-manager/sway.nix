@@ -322,6 +322,9 @@ in
         "Mod4+minus" = "move scratchpad";
         "Mod4+plus" = "scratchpad show";
 
+        # when kitty is on the left, press "super + alt + k" to resize kitty to 25% of screen width
+        "Mod4+Mod1+k" = ''[app_id="kitty" workspace="__focused__"] resize set width 25 ppt'';
+
         # grouping step 1: select the first window.
         "Mod4+g" = "unmark group-1; mark group-1";
         # grouping step 2: group the focused window with the selected window.
