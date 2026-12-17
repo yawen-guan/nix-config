@@ -76,6 +76,7 @@
     openconnect
     ttfautohint
     ispell
+    blender
 
     # ===== GenAI =====
     unstable.codex
