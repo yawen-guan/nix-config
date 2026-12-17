@@ -81,6 +81,7 @@ in
     peaclock
     playerctl
     brightnessctl
+    waybar-lyric
 
     # screenshot
     sway-contrib.grimshot

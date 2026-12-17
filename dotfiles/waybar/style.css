@@ -196,3 +196,15 @@ trough highlight {
     background-color: @fg;
     background-image: none; /* Some gtk themes set an svg for background. */
 }
+
+#custom-lyrics {
+    font-family: "Ubuntu", "IBM Plex Sans";
+    font-weight: 500;
+    color: @spotifygreen;
+    font-size: 14px;
+    padding: 0 12px;
+}
+
+#custom-lyrics.paused {
+    color: #888888;
+}

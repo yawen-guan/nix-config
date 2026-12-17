@@ -9,7 +9,8 @@
         "modules" : [
             "sway/workspaces",
             "sway/mode",
-            "mpris",
+            // "mpris",
+            "custom/lyrics"
         ]
     },
 

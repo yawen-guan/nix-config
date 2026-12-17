@@ -30,6 +30,7 @@
     alegreya-sans
     source-sans
     symbola
+    ibm-plex
     # chinese
     lxgw-wenkai
 
